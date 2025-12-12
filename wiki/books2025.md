@@ -8,7 +8,7 @@ abstract: ""
 ---
 # My 2025 Books  
 A list of my 2025 reads as of 01/12/25, sorted by month.  
-Current Read: Villette - Charlotte Bronte  
+Current Read: The Alchemist - Paulo Coelho   
 
 ### January  
 Blood & Honey - Shelby Mahurin  
@@ -68,4 +68,7 @@ The Nature of Disappearing - Kimi Cunningham Grant
 Room - Emma Donoghue  
 I Who Have Never Known Men - Jaqueline Harpman  
 The Invisible Life of Addie LaRue - V.E. Schwab  
+
+### December  
+Villette - Charlotte Bronte  
 
