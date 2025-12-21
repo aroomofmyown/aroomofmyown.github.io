@@ -23,6 +23,8 @@ abstract: "Leave empty if you don't want to feature an abstract. "
 - Coral: 25-45-110-25
 - Hunter: 5-125-25-90-30
 - Svabo: 100-25-60-75-45-110
+- Wolf: 25-75-60-40-15
+- Street: 5-70-70-5
   
 - Loaf: 25-55-5-60-10
 - Morgan: 60-60-25-40-15-100-45-65
