@@ -8,7 +8,8 @@ abstract: ""
 ---
 # My 2025 Books  
 A list of my 2025 reads as of 01/12/25, sorted by month.  
-Current Read: The Alchemist - Paulo Coelho   
+Current Read: Gone With the Wind - Margaret Mitchell  
+Circe - Madeline Miller
 
 ### January  
 Blood & Honey - Shelby Mahurin  
@@ -71,4 +72,6 @@ The Invisible Life of Addie LaRue - V.E. Schwab
 
 ### December  
 Villette - Charlotte Bronte  
+Jasper Jones - Craig Silvey  
+The Alchemist - Paulo Coelho  
 
